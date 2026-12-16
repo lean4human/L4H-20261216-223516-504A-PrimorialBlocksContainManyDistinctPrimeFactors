@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-223516-504A-PrimorialBlocksContainManyDistinctPrimeFactors",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d3ed282fb26763f09fa8ffa4d8a94b639bbf0d99f795abca52679a0e91580875",
+      "source": {
+        "revision": "43781deddccd37294d5c2936cc57374ccba63cf4",
+        "path": "README.md",
+        "sha256": "dc4dea1a28927929b49845544c76af9306168822cbd4b403168a3ccfa13263db",
+        "authors": [
+          "Paul Erdős",
+          "John L. Selfridge"
+        ],
+        "locator": "Printed p. 430 (PDF p. 3), final paragraph before REFERENCE, sentence beginning “It seems possible”. The count is defined on printed p. 428 (PDF p. 1), in the paragraph beginning “Clearly”.",
+        "prior_credit": "Erdős and Selfridge proposed the product of the first k primes as the interval length. For each fixed k at least two, Schinzel’s bound holds at every sufficiently large starting point when the last prime in that product is replaced by the next prime. Assuming Dickson’s conjecture, Desmond Weisenberg observed that for each such k there are arbitrarily large starting points where every term in the interval of primorial length minus one has at most k distinct prime factors.\n\n埃尔德什与塞尔弗里奇提出用前 k 个素数的乘积作为区间长度。对每个固定的至少为二的 k，将乘积的最后一个素数替换为下一个素数后，Schinzel 的上界适用于所有充分大的起点。在 Dickson 猜想成立的条件下，Desmond Weisenberg 指出，对每个这样的 k，长度比前 k 个素数之积少一的区间有任意大的起点，使得其中每项至多有 k 个不同的素因子。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k\\ge 2$, does there exist a threshold $N$ such that for every integer $n\\ge N$, some integer $m$ in $[n,n+P_k)$ satisfies $\\omega(m)>k$? Equivalently, must one of the $P_k$ integers $n,n+1,\\ldots,n+P_k-1$ have at least $k+1$ distinct prime factors?",
+          "title": "Distinct prime factors in consecutive blocks of primorial length (Erdős Problem 891)",
+          "value": "The answer determines whether the product of the first k primes forces a term with more than k distinct prime factors in every sufficiently late block of that length."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 2$，是否存在阈值 $N$，使得对每个整数 $n\\ge N$，左闭右开区间 $[n,n+P_k)$ 内都有一个整数 $m$ 满足 $\\omega(m)>k$？也就是说，连续的 $P_k$ 个整数 $n,n+1,\\ldots,n+P_k-1$ 中是否必有一项至少含 $k+1$ 个不同的素因子？",
+          "title": "长度为前若干素数之积的连续整数段中的不同素因子（埃尔德什第 891 题）",
+          "value": "判定长度为前 k 个素数之积的连续整数段，起点充分大时是否必有一项含超过 k 个不同的素因子。"
+        }
+      }
+    }
+  }
 }
